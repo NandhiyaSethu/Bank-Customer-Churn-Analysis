@@ -16,8 +16,8 @@ Identify which customer groups leave the bank and what drives churn.
 Power BI, Power Query, DAX
 
 ## Dashboard Preview
-![Dashboard overview](dashboard-overview.png)
-![Churn by age](churn-by-age.png)
+![Dashboard overview](Bank Customer Churn Analysis Dashboard.png)
+![Churn by age](churn-by-gender.png)
 
 ## Files
 - `bank-churn.pbix`: Power BI report (open in Power BI Desktop)
