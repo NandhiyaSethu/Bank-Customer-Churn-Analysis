@@ -1,1 +1,23 @@
 # Bank-Customer-Churn-Analysis
+
+## Goal
+Identify which customer groups leave the bank and what drives churn.
+
+## Data
+10,000 banking customers from [Bank Customer Churn Prediction from a public Kaggle dataset].
+
+## Key Findings
+- 49.45% churn in the 45–59 age band
+- Germany churns at 32.44% - 2x higher than France (16.15%) and Spain (16.67%)
+- Inactive customers had about double the churn risk
+- Credit score has minimal impact- only 4% gap between poor and excellent.
+
+## Tools
+Power BI, Power Query, DAX
+
+## Dashboard Preview
+![Dashboard overview](dashboard-overview.png)
+![Churn by age](churn-by-age.png)
+
+## Files
+- `bank-churn.pbix`: Power BI report (open in Power BI Desktop)
