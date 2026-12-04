@@ -20,4 +20,4 @@ Power BI, Power Query, DAX
 ![Churn by age](https://github.com/NandhiyaSethu/Bank-Customer-Churn-Analysis/blob/main/Churn_by_Gender.png.png)
 
 ## Files
-- `bank-churn.pbix`: Power BI report (open in Power BI Desktop)
+- `https://app.powerbi.com/groups/me/reports/4eb0cb0d-b910-4bab-85d8-1a0eac0adbae/0b11d46350a06d22bda3?experience=power-bi`: Power BI report (open in Power BI Desktop)
